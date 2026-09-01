@@ -7,8 +7,8 @@ Date: November 9th, 2007
 
 You should use DecoderRing instead of this script https://macintoshgarden.org/games/decoder-ring
 
-Renewed: 6RHH-NTHR-M447
-Date: Sat Aug  1 01:32:28 UTC 2026
+Renewed: 69HG-NTHR-M446
+Date: Tue Sep  1 05:51:17 UTC 2026
 
 https://macintoshgarden.org/games/escape-velocity-nova
 
